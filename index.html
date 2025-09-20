@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gradient Boosting Playground — Noisy Quadratic</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Noisy Quadratic Dataset</h1>
+      <p class="subtitle">Points sampled from a quadratic curve with random noise.</p>
+    </header>
+
+    <section class="controls">
+      <button id="regenerateBtn" type="button">Regenerate Data</button>
+    </section>
+
+    <main class="plot-area">
+      <div class="plot-grid">
+        <svg id="plot-l1" viewBox="0 0 800 320" role="img" aria-label="Level 1: dataset with first weak learner prediction"></svg>
+        <svg id="resid-l1" viewBox="0 0 800 220" role="img" aria-label="Level 1: residuals with weak learner fit"></svg>
+        <svg id="plot-l2" viewBox="0 0 800 320" role="img" aria-label="Level 2: dataset with cumulative prediction"></svg>
+        <svg id="resid-l2" viewBox="0 0 800 220" role="img" aria-label="Level 2: residuals after cumulative prediction"></svg>
+        <svg id="plot-l3" viewBox="0 0 800 320" role="img" aria-label="Level 3: dataset with cumulative prediction"></svg>
+        <svg id="resid-l3" viewBox="0 0 800 220" role="img" aria-label="Level 3: residuals after cumulative prediction"></svg>
+      </div>
+    </main>
+
+    
+
+    <script type="module" src="script.js"></script>
+  </body>
+  </html>
